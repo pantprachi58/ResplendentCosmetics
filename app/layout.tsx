@@ -37,8 +37,9 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        {/* Google Tag Manager */}
+        {/* Google Tag Manager + Google Ads tag (AW-801285645); both share the dataLayer/gtag init below */}
         <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5Z4S85WQ"></script>
+        <script async src="https://www.googletagmanager.com/gtm.js?id=AW-801285645"></script>
         <script
           dangerouslySetInnerHTML={{
             __html: `window.dataLayer = window.dataLayer || [];
