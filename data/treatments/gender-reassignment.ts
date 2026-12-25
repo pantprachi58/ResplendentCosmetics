@@ -1,4 +1,4 @@
-import type { CalloutData, CtaBandData, ProcessData, TreatmentHeroData } from "./types";
+import type { CalloutData, CtaBandData, ImageRef, ProcessData, TreatmentHeroData } from "./types";
 import { bookConsultationCta, clinicMeta } from "./shared";
 
 // Content sourced from https://www.resplendentcosmetics.com/gender-reassignment-surgery.php.
@@ -42,6 +42,42 @@ export const genderReassignmentHero: TreatmentHeroData = {
     footLabel: "Consultation Studio",
     footValue: "R-9, Greater Kailash Part 1, New Delhi",
   },
+};
+
+export type RegenerativeTreatmentsData = {
+  title: string;
+  cards: {
+    title: string;
+    tone: "navy" | "light";
+    image: ImageRef;
+    description?: string;
+    treatments: string[];
+  }[];
+};
+
+export const regenerativeTreatments: RegenerativeTreatmentsData = {
+  title: "Regenerative Treatments",
+  cards: [
+    {
+      title: "Hair",
+      tone: "navy",
+      image: {
+        src: "/images/pages/prp-therapy/prp-scalp-injection.jpg",
+        alt: "Clinician holding a syringe above a patient's scalp",
+      },
+      treatments: ["Platelet-rich plasma (PRP)", "Exosomes", "Hair peptides (filler)", "Hair threads"],
+    },
+    {
+      title: "Facial Skin",
+      tone: "light",
+      image: {
+        src: "/images/pages/dermal-fillers/cheek-fillers.webp",
+        alt: "Clinician preparing a facial filler injection near a patient's cheek",
+      },
+      description: "Biostimulatory or bio-remodelling fillers",
+      treatments: ["HArmonyCa", "Sculptra"],
+    },
+  ],
 };
 
 export const genderReassignmentProcess: ProcessData = {
