@@ -233,7 +233,7 @@ export const beforeAfter = {
       "Your privacy is protected at every step",
     ],
     cta: bookConsultationCta("Book a Private Consultation"),
-    ...samplePair("/images/Regenerative.jpeg", "Regenerative Medicinesurgery"),
+    ...samplePair("/images/gender_before_after.jpeg", "Regenerative Medicinesurgery"),
   },
   "laser-hair-removal": {
     eyebrow: "Laser Aesthetics",

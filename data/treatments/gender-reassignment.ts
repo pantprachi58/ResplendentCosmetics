@@ -13,19 +13,19 @@ export const genderReassignmentMeta = {
 
 export const genderReassignmentHero: TreatmentHeroData = {
   breadcrumb: "Regenerative Medicine",
-  eyebrow: "gender-reassignment",
+  eyebrow: "REGENERATIVE MEDICINE",
   title: "Regenerative Medicine ",
   highlight: "Surgery",
   lead: "Advanced regenerative treatments designed to support natural healing, improve tissue health, and restore vitality through personalized, patient-centered care.",
   pills: [
     { icon: "lock", label: "Confidential Consultation" },
-    { icon: "psychology", label: "Psychiatric Evaluation" },
-    { icon: "gavel", label: "Medico-Legal Guidance" },
+    { icon: "psychology", label: "Hair & Scalp Restoration" },
+    { icon: "gavel", label: "Advanced Skin Rejuvenation" },
     { icon: "timeline", label: "Treatment Over Time" },
   ],
   primaryCta: bookConsultationCta("Book a Confidential Consultation"),
   image: {
-    src: "/images/Regenerative.jpeg",
+    src: "/images/gender.jpeg",
     alt: "Male torso representing gender-affirming body contouring",
     tag: "Gender-Affirming Care",
   },
