@@ -13,7 +13,7 @@ export const genderReassignmentMeta = {
 
 export const genderReassignmentHero: TreatmentHeroData = {
   breadcrumb: "Regenerative Medicine",
-  eyebrow: "Gender-Affirming Care",
+  eyebrow: "gender-reassignment",
   title: "Regenerative Medicine ",
   highlight: "Surgery",
   lead: "Advanced regenerative treatments designed to support natural healing, improve tissue health, and restore vitality through personalized, patient-centered care.",
@@ -29,19 +29,19 @@ export const genderReassignmentHero: TreatmentHeroData = {
     alt: "Male torso representing gender-affirming body contouring",
     tag: "Gender-Affirming Care",
   },
-  card: {
-    eyebrow: "Your Journey",
-    title: "Step-by-Step Guidance",
-    icon: "diversity_3",
-    checklist: [
-      "Male-to-female and female-to-male transition",
-      "Surgical and hormonal treatment over time",
-      "Medico-legal formalities completed first",
-      "Psychiatric opinions as part of the process",
-    ],
-    footLabel: "Consultation Studio",
-    footValue: "R-9, Greater Kailash Part 1, New Delhi",
-  },
+  // card: {
+  //   eyebrow: "Your Journey",
+  //   title: "Step-by-Step Guidance",
+  //   icon: "diversity_3",
+  //   checklist: [
+  //     "Male-to-female and female-to-male transition",
+  //     "Surgical and hormonal treatment over time",
+  //     "Medico-legal formalities completed first",
+  //     "Psychiatric opinions as part of the process",
+  //   ],
+  //   footLabel: "Consultation Studio",
+  //   footValue: "R-9, Greater Kailash Part 1, New Delhi",
+  // },
 };
 
 export type RegenerativeTreatmentsData = {

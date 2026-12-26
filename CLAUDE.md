@@ -152,3 +152,13 @@ Path alias: `@/*` → repo root (e.g. `@/components/Icon`, `@/data/procedures`).
 - Contact details (phone `+91 99103 91229`, Greater Kailash address, hours) are hardcoded in many places: components (`Header`, `Footer`, `Hero`, `AppointmentCta`, `InternationalDesk`, `Facility`, `treatment/CtaBand`, `booking/BookingWizard`, `contact/ContactForm`, `about/*`), pages (`about`, `book-consultation`, `why-choose-us`, ...) and data files (`contact`, `booking`, `doctorProfiles`, `whyChooseUs`, `treatments/shared` and several `treatments/*.ts`). Grep for `99103` / `Greater Kailash` and update them all together.
 - `components/WhatsAppButton.tsx` uses a **placeholder** number (`919876543210`). Replace it with the real WhatsApp number before launch.
 - The home `Procedures` filter splits cards by `cardTone` (`blue` = surgical, `emerald` = dermatology), not by `badge` like `app/(site)/treatments/TreatmentsCatalog.tsx` does.
+
+<!-- BEGIN:nextjs-agent-rules -->
+
+# This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
+<!-- END:nextjs-agent-rules -->
